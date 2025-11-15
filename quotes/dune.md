@@ -1,2 +1,2 @@
 The spice must flow.
-eof
+Fear is the mind-killer.
